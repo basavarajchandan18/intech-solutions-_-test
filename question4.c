@@ -1,0 +1,2 @@
+My favorite subject is DBMS .I am proud of this work because I did not just write queries; I thought from a database designer’s perspective. I understood how wrong design can lead to redundancy, anomalies, and performance issues.
+I like DBMS because it combines logical thinking, real-world problem solving, and data consistency, and it is used in almost every software application.
